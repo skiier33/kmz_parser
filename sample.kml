@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>Test Document</name>
+    <Folder>
+      <name>Sites</name>
+      <Placemark>
+        <name>Site A</name>
+        <description>First site</description>
+        <ExtendedData>
+          <Data name="category"><value>Residential</value></Data>
+        </ExtendedData>
+        <Point>
+          <coordinates>-122.4194,37.7749,10</coordinates>
+        </Point>
+      </Placemark>
+      <Placemark>
+        <name>Site B</name>
+        <description>Second site</description>
+        <ExtendedData>
+          <SchemaData schemaUrl="#schema">
+            <SimpleData name="category">Commercial</SimpleData>
+          </SchemaData>
+        </ExtendedData>
+        <Point>
+          <coordinates>-122.4094,37.7849,20</coordinates>
+        </Point>
+      </Placemark>
+    </Folder>
+    <Placemark>
+      <name>Standalone</name>
+      <Point>
+        <coordinates>-122.4294,37.7649,0</coordinates>
+      </Point>
+    </Placemark>
+  </Document>
+</kml>
